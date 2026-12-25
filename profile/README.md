@@ -80,6 +80,7 @@ and no image is public under this name. The first packages will go to the
 | Repository | What it is |
 |:--|:--|
 | **xcyOS** | the system itself; private while it is being reworked |
+| [**web**](https://github.com/xcyOS/web) | the source of [os.xcy.cx](https://os.xcy.cx) |
 | [**pkgs**](https://github.com/xcyOS/pkgs) | the signed packages, once the first ones are published |
 | [**kernel**](https://github.com/xcyOS/kernel) | the kernel recipe and experiments |
 | [**infra**](https://github.com/xcyOS/infra) | the tool that builds the installation image, once it is exported |

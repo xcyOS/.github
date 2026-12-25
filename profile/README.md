@@ -1,0 +1,98 @@
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/banner.svg"><img src="assets/banner.svg" alt="xcyOS: Zero overhead, Void underneath" width="100%"></picture></p>
+
+<h3 align="center">A Linux distribution that owns its stack, from the boot guard to the last pixel.</h3>
+
+<p align="center">Built on <a href="https://voidlinux.org">Void Linux</a>. The desktop, the installer and the updater are written in Rust and ship with two tuned kernels as one product.</p>
+
+<p align="center">
+  <a href="https://os.xcy.cx"><b>Website</b></a> ·
+  <a href="#the-desktop"><b>Desktop</b></a> ·
+  <a href="#under-the-hood"><b>Under the hood</b></a> ·
+  <a href="#an-update-you-can-take-back"><b>Rollback</b></a> ·
+  <a href="#where-it-stands"><b>Status</b></a>
+</p>
+
+<p align="center"><img src="assets/desktop.png" alt="The xcyde desktop: bar, dock, clock, calendar, a processor graph and the launcher" width="100%"></p>
+
+## Three promises
+
+| **Quiet** | **Whole** | **Reversible** |
+|:--|:--|:--|
+| An idle desktop redraws nothing. No polling loops: every part sleeps until something happens. | One product, one version, one update. The compositor and the shell speak the same typed language. | On btrfs, the default, every update is snapshotted first. If the machine fails to boot twice, it goes back by itself. |
+
+## The desktop
+
+**xcyde** puts your windows on an infinite canvas. Pan, zoom and pinch with
+the trackpad; the screen is a view onto a plane that never ends, and every
+monitor is its own view.
+
+| | |
+|:--|:--|
+| <img src="assets/widgets.png" alt="Desktop widgets: clocks, calendars, the moon, a countdown and notes"> | <img src="assets/settings.png" alt="Settings: palettes, a custom colour and the tones of the whole desktop"> |
+| **Widgets** that live on the desktop itself | **One palette** recolours the desktop and its apps |
+
+- **`xcywm`**, the compositor: redraws only what changed, blurs in one pass,
+  and has night light, wallpaper and variable refresh rate built in.
+- **`xcysh`**, the shell: bar, dock, launcher, notifications, settings and
+  lock screen in one process.
+- **`xcygreet`** signs you in. **`xcyfiles`**, **`xcyview`**, **`xcyplay`** and
+  **`xcyshot`** are the files, pictures, media and screenshots.
+
+## Under the hood
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/layers.svg"><img src="assets/layers.svg" alt="Layer by layer: what xcyOS owns (desktop, system tool, kernels, boot guard, signed repository, image builder) and what each is built on" width="100%"></picture></p>
+
+- **Two tuned kernels.** BORE scheduler, Clang ThinLTO, `-O3`. One runs on any
+  x86-64 machine, one is built for Zen 4 and Zen 5; the installer reads the
+  processor's flags and picks.
+- **Fitted to the machine.** Drivers, firmware and services are installed only
+  for the hardware that is there.
+- **Signed delivery.** Packages go to `testing` first and move to `stable`
+  unchanged.
+- **Encrypted if you want it.** LUKS2, Limine and btrfs snapshots you can boot
+  into, all from the installer.
+
+## An update you can take back
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/way-back.svg"><img src="assets/way-back.svg" alt="The way back: a snapshot, an update, two failed boots, then the boot guard starts the last good snapshot; after it come the previous packages and the rescue kernel" width="100%"></picture></p>
+
+```sh
+sudo xcy update      # a snapshot on btrfs, then the new packages
+sudo xcy rollback    # keep the snapshot you booted into
+xcy doctor           # what is wrong, and how to fix it
+```
+
+One command, **`xcy`**, installs, updates, repairs and configures the system.
+On your machine it links nothing but Rust's standard library.
+
+## Small
+
+The whole desktop and the system tool, fonts included, are 74.4 MB on disk.
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/footprint.svg"><img src="assets/footprint.svg" alt="The size on disk of every program: xcywm 20.1 MB, xcysh 15.5 MB, 74.4 MB for all of them" width="100%"></picture></p>
+
+## Where it stands
+
+xcyOS is in active development. **There is nothing to install yet**: no package
+and no image is public under this name. The first packages will go to the
+`testing` channel.
+
+| Repository | What it is |
+|:--|:--|
+| **xcyOS** | the system itself; private while it is being reworked |
+| [**pkgs**](https://github.com/xcyOS/pkgs) | the signed packages, once the first ones are published |
+| [**kernel**](https://github.com/xcyOS/kernel) | the kernel recipe and experiments |
+| [**infra**](https://github.com/xcyOS/infra) | the tool that builds the installation image, once it is exported |
+
+## Standing on
+
+[Void Linux](https://voidlinux.org) ·
+[driftwm](https://github.com/malbiruk/driftwm) ·
+[smithay](https://github.com/Smithay/smithay) ·
+[neri](https://github.com/HamzaAkramv15/neri) ·
+[yami](https://github.com/Trendorin/yami) ·
+[CachyOS](https://github.com/CachyOS/linux) ·
+[Omarchy](https://github.com/omacom/omarchy-pkgs) ·
+[Ryoku](https://github.com/Ryoku-dev/ryoku)
+
+<sub>xcyOS is an independent Linux® distribution based on Void Linux. It is not affiliated with, sponsored by or endorsed by the Void Linux project. Linux® is the registered trademark of Linus Torvalds in the U.S. and other countries.</sub>

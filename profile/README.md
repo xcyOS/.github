@@ -13,7 +13,7 @@
   <a href="#where-it-stands"><b>Status</b></a>
 </p>
 
-<p align="center"><img src="assets/modern.png" alt="The xcyde desktop: bar, dock, clock, calendar, weather, launcher, control panel and system meters" width="100%"></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/modern.png"><img src="assets/tour.webp" alt="The oxcyde desktop in use: the canvas moves under the dot grid, the launcher finds a setting, the control panel opens, and the look changes from modern to terminal, pixel and light" width="100%"></picture></p>
 
 ## Three promises
 
@@ -23,7 +23,7 @@
 
 ## The desktop
 
-**xcyde** puts your windows on an infinite canvas. Pan, zoom and pinch with
+**oxcyde** puts your windows on an infinite canvas. Pan, zoom and pinch with
 the trackpad; the screen is a view onto a plane that never ends, and every
 monitor is its own view.
 
@@ -42,7 +42,7 @@ monitor is its own view.
 ## Three styles, fifteen themes
 
 Every theme works in every style, dark or light, and the apps and the login
-screen follow. The picture at the top is **modern** in the theme **noir**, which
+screen follow. The picture at the top starts in **modern** in the theme **noir**, which
 a new install starts with.
 
 | | |
@@ -50,7 +50,7 @@ a new install starts with.
 | <img src="assets/terminal.png" alt="The terminal style in the theme phosphor"> | <img src="assets/pixel.png" alt="The pixel style in the theme violet"> |
 | **Terminal**: frames, sharp lines and a mono font | **Pixel**: a pixel font and whole-pixel shapes |
 
-<p align="center"><img src="assets/themes.png" alt="The fifteen themes in the modern style: noir, phosphor, amber, ice, violet, ember, mono, acid, neon, sakura, blood, arctic, moss, midnight and abyss" width="100%"></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/themes.png"><img src="assets/themes.webp" alt="The fifteen themes in the modern style, one after the other: noir, phosphor, amber, ice, violet, ember, mono, acid, neon, sakura, blood, arctic, moss, midnight and abyss" width="100%"></picture></p>
 
 <p align="center"><img src="assets/light.png" alt="The modern style in the theme ice, light" width="100%"></p>
 
@@ -75,12 +75,12 @@ a new install starts with.
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/way-back.svg"><img src="assets/way-back.svg" alt="The way back: a snapshot, an update, two failed boots, then the boot guard starts the last good snapshot; after it come the previous packages and the rescue kernel" width="100%"></picture></p>
 
 ```sh
-sudo xcy update      # a snapshot on btrfs, then the new packages
-sudo xcy rollback    # keep the snapshot you booted into
-xcy doctor           # what is wrong, and how to fix it
+sudo oxcy update      # a snapshot on btrfs, then the new packages
+sudo oxcy rollback    # keep the snapshot you booted into
+oxcy doctor           # what is wrong, and how to fix it
 ```
 
-One command, **`xcy`**, installs, updates, repairs and configures the system.
+One command, **`oxcy`**, installs, updates, repairs and configures the system.
 On your machine it links nothing but Rust's standard library.
 
 ## Small

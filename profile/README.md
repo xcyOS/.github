@@ -91,15 +91,15 @@ The whole desktop and the system tool, fonts included, are 75.0 MB on disk.
 
 ## Where it stands
 
-xcyOS is in active development. The first packages are out,
-[v0.1.0](https://github.com/xcyOS/pkgs/releases/tag/v0.1.0), and so is
+xcyOS is in active development. The packages are at
+[v0.1.0](https://github.com/xcyOS/pkgs/releases/tag/v0.1.0), and there is
 [a small install image](https://github.com/xcyOS/pkgs/releases/tag/image-2026-12-26),
-239 MB, which downloads the system while it installs. **It is a first test**: it
+239 MB, which downloads the system while it installs. **It is a test image**: it
 has run in virtual machines only, and it erases the disk you choose.
 
 | Repository | What it is |
 |:--|:--|
-| **oxcy** | the source of the whole system, named after its tool; private while it is being reworked |
+| **oxcy** | the source of the whole system, private for now |
 | [**web**](https://github.com/xcyOS/web) | the source of [os.xcy.cx](https://os.xcy.cx) |
 | [**pkgs**](https://github.com/xcyOS/pkgs) | the signed packages and the install image |
 | [**kernel**](https://github.com/xcyOS/kernel) | the kernel recipe and experiments |

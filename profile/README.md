@@ -7,12 +7,13 @@
 <p align="center">
   <a href="https://os.xcy.cx"><b>Website</b></a> ·
   <a href="#the-desktop"><b>Desktop</b></a> ·
+  <a href="#three-styles-fifteen-themes"><b>Styles</b></a> ·
   <a href="#under-the-hood"><b>Under the hood</b></a> ·
   <a href="#an-update-you-can-take-back"><b>Rollback</b></a> ·
   <a href="#where-it-stands"><b>Status</b></a>
 </p>
 
-<p align="center"><img src="assets/desktop.png" alt="The xcyde desktop: bar, dock, clock, calendar, a processor graph and the launcher" width="100%"></p>
+<p align="center"><img src="assets/modern.png" alt="The xcyde desktop: bar, dock, clock, calendar, weather, launcher, control panel and system meters" width="100%"></p>
 
 ## Three promises
 
@@ -28,8 +29,8 @@ monitor is its own view.
 
 | | |
 |:--|:--|
-| <img src="assets/widgets.png" alt="Desktop widgets: clocks, calendars, the moon, a countdown and notes"> | <img src="assets/settings.png" alt="Settings: palettes, a custom colour and the tones of the whole desktop"> |
-| **Widgets** that live on the desktop itself | **One palette** recolours the desktop and its apps |
+| <img src="assets/widgets.png" width="480" alt="Desktop widgets: clocks, calendars, the moon, a countdown and notes"> | <img src="assets/settings.png" width="480" alt="The colour settings with all fifteen themes, in the theme midnight"> |
+| **Widgets** that live on the desktop itself | **One click** recolours the desktop and its apps |
 
 - **`xcywm`**, the compositor: redraws only what changed, blurs in one pass,
   and has night light, wallpaper and variable refresh rate built in.
@@ -37,6 +38,23 @@ monitor is its own view.
   lock screen in one process.
 - **`xcygreet`** signs you in. **`xcyfiles`**, **`xcyview`**, **`xcyplay`** and
   **`xcyshot`** are the files, pictures, media and screenshots.
+
+## Three styles, fifteen themes
+
+Every theme works in every style, dark or light, and the apps and the login
+screen follow. The picture at the top is **modern** in the theme **noir**, which
+a new install starts with.
+
+| | |
+|:--|:--|
+| <img src="assets/terminal.png" alt="The terminal style in the theme phosphor"> | <img src="assets/pixel.png" alt="The pixel style in the theme violet"> |
+| **Terminal**: frames, sharp lines and a mono font | **Pixel**: a pixel font and whole-pixel shapes |
+
+<p align="center"><img src="assets/themes.png" alt="The fifteen themes in the modern style: noir, phosphor, amber, ice, violet, ember, mono, acid, neon, sakura, blood, arctic, moss, midnight and abyss" width="100%"></p>
+
+<p align="center"><img src="assets/light.png" alt="The modern style in the theme ice, light" width="100%"></p>
+
+<sub>The panels are drawn by the shell itself and laid out over a plain backdrop with sample data.</sub>
 
 ## Under the hood
 

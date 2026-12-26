@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/banner.svg"><img src="assets/banner.svg" alt="xcyOS: Zero overhead, Void underneath" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/banner.svg"><img src="assets/banner.svg" alt="xcyOS: Zero overhead. Void underneath." width="100%"></picture></p>
 
 <h3 align="center">A Linux distribution that owns its stack, from the boot guard to the last pixel.</h3>
 
@@ -102,6 +102,7 @@ and no image is public under this name. The first packages will go to the
 | [**pkgs**](https://github.com/xcyOS/pkgs) | the signed packages, once the first ones are published |
 | [**kernel**](https://github.com/xcyOS/kernel) | the kernel recipe and experiments |
 | [**infra**](https://github.com/xcyOS/infra) | the tool that builds the installation image |
+| [**apps**](https://github.com/xcyOS/apps) | side apps: the Claude Desktop installer and appbench |
 
 ## Standing on
 

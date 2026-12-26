@@ -85,21 +85,23 @@ On your machine it links nothing but Rust's standard library.
 
 ## Small
 
-The whole desktop and the system tool, fonts included, are 74.4 MB on disk.
+The whole desktop and the system tool, fonts included, are 75.0 MB on disk.
 
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/footprint.svg"><img src="assets/footprint.svg" alt="The size on disk of every program: xcywm 20.1 MB, xcysh 15.5 MB, 74.4 MB for all of them" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/footprint.svg"><img src="assets/footprint.svg" alt="The size on disk of every program: xcywm 20.2 MB, xcysh 15.6 MB, 75.0 MB for all of them" width="100%"></picture></p>
 
 ## Where it stands
 
-xcyOS is in active development. **There is nothing to install yet**: no package
-and no image is public under this name. The first packages will go to the
-`testing` channel.
+xcyOS is in active development. The first packages are out,
+[v0.1.0](https://github.com/xcyOS/pkgs/releases/tag/v0.1.0), and so is
+[a small install image](https://github.com/xcyOS/pkgs/releases/tag/image-2026-12-26),
+239 MB, which downloads the system while it installs. **It is a first test**: it
+has run in virtual machines only, and it erases the disk you choose.
 
 | Repository | What it is |
 |:--|:--|
 | **oxcy** | the source of the whole system, named after its tool; private while it is being reworked |
 | [**web**](https://github.com/xcyOS/web) | the source of [os.xcy.cx](https://os.xcy.cx) |
-| [**pkgs**](https://github.com/xcyOS/pkgs) | the signed packages, once the first ones are published |
+| [**pkgs**](https://github.com/xcyOS/pkgs) | the signed packages and the install image |
 | [**kernel**](https://github.com/xcyOS/kernel) | the kernel recipe and experiments |
 | [**infra**](https://github.com/xcyOS/infra) | the tool that builds the installation image |
 | [**apps**](https://github.com/xcyOS/apps) | side apps: the Claude Desktop installer and appbench |

@@ -59,7 +59,7 @@ a new install starts with.
 
 ## Apps of our own
 
-Five apps made for this desktop. Pick them while you install, or add one later
+Four apps made for this desktop. Pick them while you install, or add one later
 with `sudo oxcy pkg group add octo`. All are off unless you choose them.
 
 | App | What it does |
@@ -67,7 +67,6 @@ with `sudo oxcy pkg group add octo`. All are off unless you choose them.
 | [**octo**](https://github.com/avoidableslop/octo) | a file manager that also shows where your disk space went |
 | [**tokengraph**](https://github.com/avoidableslop/tokengraph) | how many tokens your AI coding tools use, and what they cost |
 | [**evevoid**](https://github.com/avoidableslop/evevoid) | the market, industry, intel and war desks of EVE Online |
-| [**igor-ai**](https://github.com/avoidableslop/igor-ai) | trains and runs small language models on your own machine |
 | [**endlessvoid**](https://github.com/xcyOS/endlessvoid) | endless walls for the infinite canvas, and an ASCII generator |
 
 ## Under the hood

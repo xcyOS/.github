@@ -107,18 +107,14 @@ All programs of the desktop and the system tool together are 73.3 MB on disk.
 
 xcyOS 0.1.0 is an early version, in active development.
 
-- [**Install image**](https://github.com/xcyOS/pkgs/releases/tag/image-2026-12-27), 236 MB. It downloads
-  the system, about 1.6 GB, while it installs.
-- [**Signed packages**](https://github.com/xcyOS/pkgs/releases/tag/v0.1.0) of version 0.1.0.
-
-**This is a test image**: it has run in virtual machines only, and it erases
-the disk you choose.
+The [signed packages](https://github.com/xcyOS/pkgs/releases/tag/v0.1.0) of version 0.1.0 are
+public. There is no install image to download at the moment.
 
 | Repository | What it is |
 |:--|:--|
 | **oxcy** | the source of the whole system, private for now |
 | [**web**](https://github.com/xcyOS/web) | the source of [os.xcy.cx](https://os.xcy.cx) |
-| [**pkgs**](https://github.com/xcyOS/pkgs) | the signed packages and the install image |
+| [**pkgs**](https://github.com/xcyOS/pkgs) | the signed packages |
 | [**kernel**](https://github.com/xcyOS/kernel) | the kernel recipe and experiments |
 | [**infra**](https://github.com/xcyOS/infra) | the tool that builds the installation image |
 | [**xcycontrol**](https://github.com/xcyOS/xcycontrol) | the control center: firewall, AppArmor, services, kernels and more |

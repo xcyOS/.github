@@ -64,10 +64,10 @@ with `sudo oxcy pkg group add octo`. All are off unless you choose them.
 
 | App | What it does |
 |:--|:--|
-| [**octo**](https://github.com/avoidableslop/octo) | a file manager that also shows where your disk space went |
-| [**tokengraph**](https://github.com/avoidableslop/tokengraph) | how many tokens your AI coding tools use, and what they cost |
+| **octo** | a file manager that also shows where your disk space went |
+| **tokengraph** | how many tokens your AI coding tools use, and what they cost |
 | [**evevoid**](https://github.com/avoidableslop/evevoid) | the market, industry, intel and war desks of EVE Online |
-| [**endlessvoid**](https://github.com/xcyOS/endlessvoid) | endless walls for the infinite canvas, and an ASCII generator |
+| **endlessvoid** | endless walls for the infinite canvas, and an ASCII generator |
 
 ## Under the hood
 
@@ -107,21 +107,24 @@ All programs of the desktop and the system tool together are 73.3 MB on disk.
 
 xcyOS 0.1.0 is an early version, in active development.
 
-The [signed packages](https://github.com/xcyOS/pkgs/releases/tag/v0.1.0) of version 0.1.0 are
-public. There is no install image to download at the moment.
+The repositories below are private for now, while we work towards a more
+polished release. Until then there are no packages and no install image to
+download.
 
 | Repository | What it is |
 |:--|:--|
-| **oxcy** | the source of the whole system, private for now |
-| [**web**](https://github.com/xcyOS/web) | the source of [os.xcy.cx](https://os.xcy.cx) |
-| [**pkgs**](https://github.com/xcyOS/pkgs) | the signed packages |
-| [**kernel**](https://github.com/xcyOS/kernel) | the kernel recipe and experiments |
-| [**infra**](https://github.com/xcyOS/infra) | the tool that builds the installation image |
-| [**xcycontrol**](https://github.com/xcyOS/xcycontrol) | the control center: firewall, AppArmor, services, kernels and more |
-| [**xcygui-oxcyde**](https://github.com/xcyOS/xcygui-oxcyde) | a UI toolkit for Wayland programs in Rust, in the look of the desktop |
-| [**neo**](https://github.com/xcyOS/neo) | an HDR video player on Vulkan and Wayland; not in 0.1.0 yet |
-| [**endlessvoid**](https://github.com/xcyOS/endlessvoid) | the wallpaper and ASCII generator |
-| [**apps**](https://github.com/xcyOS/apps) | side apps: the Claude Desktop installer and appbench |
+| **oxcy** | the source of the whole system |
+| **web** | the source of [os.xcy.cx](https://os.xcy.cx) |
+| **pkgs** | the signed packages |
+| **kernel** | the kernel recipe and experiments |
+| **infra** | the tool that builds the installation image |
+| **xcycontrol** | the control center: firewall, AppArmor, services, kernels and more |
+| **xcygui-oxcyde** | a UI toolkit for Wayland programs in Rust, in the look of the desktop |
+| **neo** | an HDR video player on Vulkan and Wayland; not in 0.1.0 yet |
+| **endlessvoid** | the wallpaper and ASCII generator |
+| **apps** | side apps: the Claude Desktop installer and appbench |
+| **octo** | the file manager and disk usage app |
+| **tokengraph** | the token counter for AI coding tools |
 
 ## Standing on
 

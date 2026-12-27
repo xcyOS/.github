@@ -123,6 +123,7 @@ the disk you choose.
 | [**infra**](https://github.com/xcyOS/infra) | the tool that builds the installation image |
 | [**xcycontrol**](https://github.com/xcyOS/xcycontrol) | the control center: firewall, AppArmor, services, kernels and more |
 | [**xcygui-oxcyde**](https://github.com/xcyOS/xcygui-oxcyde) | a UI toolkit for Wayland programs in Rust, in the look of the desktop |
+| [**neo**](https://github.com/xcyOS/neo) | an HDR video player on Vulkan and Wayland; not in 0.1.0 yet |
 | [**endlessvoid**](https://github.com/xcyOS/endlessvoid) | the wallpaper and ASCII generator |
 | [**apps**](https://github.com/xcyOS/apps) | side apps: the Claude Desktop installer and appbench |
 

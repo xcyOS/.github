@@ -99,17 +99,20 @@ On your machine it links nothing but Rust's standard library.
 
 ## Small
 
-The whole desktop and the system tool, fonts included, are 75.0 MB on disk.
+All programs of the desktop and the system tool together are 73.3 MB on disk.
 
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/footprint.svg"><img src="assets/footprint.svg" alt="The size on disk of every program: xcywm 20.2 MB, xcysh 15.6 MB, 75.0 MB for all of them" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/footprint.svg"><img src="assets/footprint.svg" alt="The size on disk of every program: xcywm 20.2 MB, xcysh 14.3 MB, 73.3 MB for all of them" width="100%"></picture></p>
 
 ## Where it stands
 
-xcyOS 0.1.0 is an early version, in active development. The signed packages and
-a small install image are under
-[xcyOS/pkgs releases](https://github.com/xcyOS/pkgs/releases). The image is about
-240 MB and downloads the system while it installs. **It is a test image**: it
-has run in virtual machines only, and it erases the disk you choose.
+xcyOS 0.1.0 is an early version, in active development.
+
+- [**Install image**](https://github.com/xcyOS/pkgs/releases/tag/image-2026-12-27), 236 MB. It downloads
+  the system, about 1.6 GB, while it installs.
+- [**Signed packages**](https://github.com/xcyOS/pkgs/releases/tag/v0.1.0) of version 0.1.0.
+
+**This is a test image**: it has run in virtual machines only, and it erases
+the disk you choose.
 
 | Repository | What it is |
 |:--|:--|

@@ -8,6 +8,7 @@
   <a href="https://os.xcy.cx"><b>Website</b></a> ·
   <a href="#the-desktop"><b>Desktop</b></a> ·
   <a href="#three-styles-fifteen-themes"><b>Styles</b></a> ·
+  <a href="#apps-of-our-own"><b>Apps</b></a> ·
   <a href="#under-the-hood"><b>Under the hood</b></a> ·
   <a href="#an-update-you-can-take-back"><b>Rollback</b></a> ·
   <a href="#where-it-stands"><b>Status</b></a>
@@ -56,6 +57,19 @@ a new install starts with.
 
 <sub>The panels are drawn by the shell itself and laid out over a plain backdrop with sample data.</sub>
 
+## Apps of our own
+
+Five apps made for this desktop. Pick them while you install, or add one later
+with `sudo oxcy pkg group add octo`. All are off unless you choose them.
+
+| App | What it does |
+|:--|:--|
+| [**octo**](https://github.com/avoidableslop/octo) | a file manager that also shows where your disk space went |
+| [**tokengraph**](https://github.com/avoidableslop/tokengraph) | how many tokens your AI coding tools use, and what they cost |
+| [**evevoid**](https://github.com/avoidableslop/evevoid) | the market, industry, intel and war desks of EVE Online |
+| [**igor-ai**](https://github.com/avoidableslop/igor-ai) | trains and runs small language models on your own machine |
+| [**endlessvoid**](https://github.com/xcyOS/endlessvoid) | endless walls for the infinite canvas, and an ASCII generator |
+
 ## Under the hood
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/layers.svg"><img src="assets/layers.svg" alt="Layer by layer: what xcyOS owns (desktop, system tool, kernels, boot guard, signed repository, image builder) and what each is built on" width="100%"></picture></p>
@@ -66,7 +80,8 @@ a new install starts with.
 - **Fitted to the machine.** Drivers, firmware and services are installed only
   for the hardware that is there.
 - **Signed delivery.** Packages go to `testing` first and move to `stable`
-  unchanged.
+  unchanged. An update takes only a package list that the release key signed,
+  and never an older one.
 - **Encrypted if you want it.** LUKS2, Limine and btrfs snapshots you can boot
   into, all from the installer.
 
@@ -91,10 +106,10 @@ The whole desktop and the system tool, fonts included, are 75.0 MB on disk.
 
 ## Where it stands
 
-xcyOS is in active development. The packages are at
-[v0.1.0](https://github.com/xcyOS/pkgs/releases/tag/v0.1.0), and there is
-[a small install image](https://github.com/xcyOS/pkgs/releases/tag/image-2026-12-26),
-239 MB, which downloads the system while it installs. **It is a test image**: it
+xcyOS 0.1.0 is an early version, in active development. The signed packages and
+a small install image are under
+[xcyOS/pkgs releases](https://github.com/xcyOS/pkgs/releases). The image is about
+240 MB and downloads the system while it installs. **It is a test image**: it
 has run in virtual machines only, and it erases the disk you choose.
 
 | Repository | What it is |
@@ -104,6 +119,9 @@ has run in virtual machines only, and it erases the disk you choose.
 | [**pkgs**](https://github.com/xcyOS/pkgs) | the signed packages and the install image |
 | [**kernel**](https://github.com/xcyOS/kernel) | the kernel recipe and experiments |
 | [**infra**](https://github.com/xcyOS/infra) | the tool that builds the installation image |
+| [**xcycontrol**](https://github.com/xcyOS/xcycontrol) | the control center: firewall, AppArmor, services, kernels and more |
+| [**xcygui-oxcyde**](https://github.com/xcyOS/xcygui-oxcyde) | a UI toolkit for Wayland programs in Rust, in the look of the desktop |
+| [**endlessvoid**](https://github.com/xcyOS/endlessvoid) | the wallpaper and ASCII generator |
 | [**apps**](https://github.com/xcyOS/apps) | side apps: the Claude Desktop installer and appbench |
 
 ## Standing on
